@@ -104,7 +104,7 @@ dependencies {
     // ampliaban la superficie de ataque de la cadena de suministro (5.21 y 8.8).
 
     // Coroutines
-    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0")
 
     // Core
     implementation(libs.androidx.core.ktx)
