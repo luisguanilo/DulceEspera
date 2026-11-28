@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema base de la app — DulceEspera -->
+    <!-- NoActionBar porque usamos TopAppBar de Compose -->
+    <style name="Theme.DulceEspera" parent="Theme.MaterialComponents.DayNight.NoActionBar" />
+</resources>

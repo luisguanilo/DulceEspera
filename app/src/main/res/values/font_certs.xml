@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ARCHIVO: app/src/main/res/values/font_certs.xml
+
+  Certificados oficiales del proveedor de Google Fonts.
+  Necesarios para que GoogleFont.Provider funcione en
+  Typography.kt (carga de Inter y Roboto en tiempo de ejecución
+  vía Google Play Services).
+
+  Fuente oficial: documentación de Jetpack Compose
+  "Add a Google Font to your app" — no requiere descargar
+  archivos .ttf, las fuentes se obtienen on-demand desde
+  Google Play Services.
+-->
+<resources>
+    <array name="com_google_android_gms_fonts_certs">
+        <item>@array/com_google_android_gms_fonts_certs_dev</item>
+        <item>@array/com_google_android_gms_fonts_certs_prod</item>
+    </array>
+
+    <!-- Certificado de desarrollo (debug) -->
+    <array name="com_google_android_gms_fonts_certs_dev">
+        <item>
+            MIIEqDCCA5CgAwIBAgIJAPzZkR/PUNGwMA0GCSqGSIb3DQEBBAUAMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbTAeFw0wODA0MTUyMzM2NTZaFw0zNTA5MDEyMzM2NTZaMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbTCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBANbOLggKv+IxTdGNs8/TUVNC2K54ZQ+kY/3a4fJlyHQXBLALb1pHJ5JOX2nT0i5KKVN3W3y8KFHA9b+0BAd+RmZHfo2yMQpHXh4t75v3qWUWjqNwOXfjvE6zROvCSi6yvIm0sLGqgI2qB2L1QO3PDQXM7L4F1ngnlnpO7E78gWQOEbgxg9NeYrNgw5lzD86VTfg0ck1G1ovs7g6e6JC9hb6KKxbBfgvFXmLNGFXqQRwhwgnB2dx/8ckhSWZ4dRiU9OAi8jBxn4r/p+Yvve/UthM+9G2sNATIaW+Hg9dnGFAYj/Y/+OXVKLDjzKE0FUWQQ4ETC6CSZpY42yIwbWLp2eUCAwEAAaOB5jCB4zAdBgNVHQ4EFgQUgwsoDXjBpzlnVMPNzCT0fcKbcbgwgbMGA1UdIwSBqzCBqIAUgwsoDXjBpzlnVMPNzCT0fcKbcbihgZSkgZEwgY4xCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRAwDgYDVQQKEwdBbmRyb2lkMRAwDgYDVQQLEwdBbmRyb2lkMRAwDgYDVQQDEwdBbmRyb2lkMSIwIAYJKoZIhvcNAQkBFhNhbmRyb2lkQGFuZHJvaWQuY29tggkA/NmRH89Q0bAwDAYDVR0TBAUwAwEB/zANBgkqhkiG9w0BAQQFAAOCAQEAehb4kZ307hgaaXdo3pVN6riVAUSWUe9SbCkSHrA1J0vN/wSv0FAQVqs5d4HnUmDvSygTRTC7yY+R8m5DqGFavMaMrIBYqgmsx4Hjxv0EuoR7d3upJUTr9HRWpiZRoVj33+CkdLMnyL3wdY9TADxenWzaZWAWGw2pizPOl9eFNlGTpaP/JBPtUDhmaq2qJklj2lZriDhuYHTHQbAGzPmGjlA2QGZpknAULPGGuTRDV9OACpvKr1FCAGUI5lFy5MFcDDjy3rERS+IsjlqRtTThBBOJpJyqXVUyjF26ce3/uAAfgxn3JmJ+l5g3DhPjEt9Pj/AlAEnSi9hNQrqkmRG2DXk=
+        </item>
+    </array>
+
+    <!-- Certificado de producción (release / Play Store) -->
+    <array name="com_google_android_gms_fonts_certs_prod">
+        <item>
+            MIIEQzCCAyugAwIBAgIJAMLgh0ZkSjCNMA0GCSqGSIb3DQEBBAUAMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDAeFw0wODA4MjEyMzEzMzRaFw0zNjAxMDcyMzEzMzRaMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBANbOLggKv+IxTdGNs8/TUVNC2K54ZQ+kY/3a4fJlyHQXBLALb1pHJ5JOX2nT0i5KKVN3W3y8KFHA9b+0BAd+RmZHfo2yMQpHXh4t75v3qWUWjqNwOXfjvE6zROvCSi6yvIm0sLGqgI2qB2L1QO3PDQXM7L4F1ngnlnpO7E78gWQOEbgxg9NeYrNgw5lzD86VTfg0ck1G1ovs7g6e6JC9hb6KKxbBfgvFXmLNGFXqQRwhwgnB2dx/8ckhSWZ4dRiU9OAi8jBxn4r/p+Yvve/UthM+9G2sNATIaW+Hg9dnGFAYj/Y/+OXVKLDjzKE0FUWQQ4ETC6CSZpY42yIwbWLp2eUCAwEAAaOB6jCB5zAdBgNVHQ4EFgQUgwsoDXjBpzlnVMPNzCT0fcKbcbgwgbcGA1UdIwSBrzCBrIAUgwsoDXjBpzlnVMPNzCT0fcKbcbihgZqkgZcwgZQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbYIJAMLgh0ZkSjCNMAwGA1UdEwQFMAMBAf8wDQYJKoZIhvcNAQEEBQADggEBABnTDPEPYxO3WCRRYTeBnoOX3W6mNVf+9P+u+EwGTPbX/+Fk2c5C+H6ZxXBkN6FvOK0FdU0V13D4WfNGgY2j6X8+ZF6KqB2GBJfn4j6m2KOY8t/G6IjW0+xVUKBYqtIvFKddxIc6n38ckPwH4n2gJDqHFTxHy0+kjQpAi2DSXmEm6Vfk+EW+8c4j5RaaSjcrtbDw=
+        </item>
+    </array>
+</resources>

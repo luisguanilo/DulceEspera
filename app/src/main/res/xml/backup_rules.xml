@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Reglas de respaldo para Android 11 o anterior (ISO/IEC 27002:2022 – 8.13 y 5.34).
+  Se excluyen la base cifrada y las preferencias que guardan la clave envuelta:
+  una copia restaurada en otro equipo no podría descifrarse y expondría metadatos.
+-->
+<full-backup-content>
+    <exclude domain="database" path="." />
+    <exclude domain="sharedpref" path="." />
+    <exclude domain="file" path="." />
+</full-backup-content>
